@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of ServiceBoard UI",
+  "description": "A modern, web-based dashboard for managing and monitoring local development services, inspired by a PowerShell WPF application. It provides a clean, dark-themed interface to start, stop, and view live logs for various services like databases, APIs, and development tools.",
+  "requestFramePermissions": []
+}

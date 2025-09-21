@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ServiceBoard UI</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Agency FB', 'sans-serif'],
+              mono: ['3270Narrow', 'monospace'],
+            },
+            colors: {
+              'base-bg': '#0a0c21',
+              'card-bg': '#1a1d36',
+              'console-bg': '#050614',
+              'border-color': '#3a3f6a',
+              'accent-green': 'rgb(90 220 140)',
+              'accent-periwinkle': '#8f99fb',
+              'text-primary': '#c0c5ff',
+              'text-secondary': '#8088cc',
+            },
+            boxShadow: {
+              'glow-periwinkle': '0 0 24px 0 rgba(143, 153, 251, 0.55)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "vite": "https://aistudiocdn.com/vite@^7.1.6",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.0.3",
+    "express": "https://aistudiocdn.com/express@^5.1.0",
+    "http": "https://aistudiocdn.com/http@^0.0.1-security",
+    "ws": "https://aistudiocdn.com/ws@^8.18.3",
+    "child_process": "https://aistudiocdn.com/child_process@^1.0.2",
+    "os": "https://aistudiocdn.com/os@^0.1.2"
+  }
+}
+</script>
+</head>
+  <body class="bg-base-bg font-sans">
+    <div id="root"></div>
+    <script type="module" src="/src/index.tsx"></script>
+  </body>
+</html>

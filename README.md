@@ -1,11 +1,34 @@
-<div align="center">
+# ServiceBoard UI
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A web-based dashboard for managing and monitoring local development services. This application consists of a React frontend and a Node.js backend.
 
-  <h1>Built with AI Studio</h2>
+## How to Run
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Prerequisites
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- [Node.js](https://nodejs.org/) (which includes npm)
+- Your local services (PostgreSQL, ComfyUI, etc.) installed and configured as specified in `src/constants.ts`.
 
-</div>
+### 1. Install Dependencies
+
+Open a terminal in the project's root directory and run:
+
+```bash
+npm install
+```
+
+This will install all the necessary packages for both the frontend and the backend. You only need to do this once.
+
+### 2. Start the Application
+
+To run both the backend server and the frontend development server at the same time, use the following command:
+
+```bash
+npm run dev
+```
+
+This command does two things:
+1.  Starts the backend server on `http://localhost:4000`.
+2.  Starts the React frontend with Vite on `http://localhost:5173` (or another available port), which should automatically open in your browser.
+
+You can now use the interface to start and stop your local services.
